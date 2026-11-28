@@ -12,7 +12,7 @@
   "templateOrigin": {
     "variant": "main",
     "repository": "CyberPunk10/template-nest-nuxt",
-    "baseVersion": "0.1.1"
+    "baseVersion": "0.2.0"
   },
   "description": "",
   "scripts": {
