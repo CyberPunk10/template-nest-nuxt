@@ -193,6 +193,8 @@ const config: LocaleEntry = {
         items: [
           { text: 'Ветки шаблона', link: '/guide/maintainer/' },
           { text: 'Релизы', link: '/guide/maintainer/release' },
+          { text: 'Деплой и TLS', link: '/guide/maintainer/deploy' },
+          { text: 'Настройка сервера', link: '/guide/maintainer/server' },
         ],
       },
     ],
